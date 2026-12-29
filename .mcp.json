@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "agentapigate-b2b": {
+      "type": "http",
+      "url": "https://mcp.agentapigate.ai/mcp/b2b",
+      "headers": {
+        "Authorization": "Bearer ${AGENTAPIGATE_API_KEY}"
+      }
+    },
+    "agentapigate-jobs": {
+      "type": "http",
+      "url": "https://mcp.agentapigate.ai/mcp/jobs",
+      "headers": {
+        "Authorization": "Bearer ${AGENTAPIGATE_API_KEY}"
+      }
+    },
+    "agentapigate-search": {
+      "type": "http",
+      "url": "https://mcp.agentapigate.ai/mcp/search",
+      "headers": {
+        "Authorization": "Bearer ${AGENTAPIGATE_API_KEY}"
+      }
+    }
+  }
+}
